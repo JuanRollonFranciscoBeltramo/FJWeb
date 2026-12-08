@@ -6,177 +6,500 @@
   <title>FJweb — Diseño Web Profesional</title>
   <meta name="description" content="Diseño web profesional desde Sunchales, Santa Fe. Sitios modernos, rápidos y pensados para crecer.">
   <link rel="icon" type="image/png" href="Imagenes/FJlogo.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
-  <meta name="google-site-verification" content="QVqwfO0jAG6dKEyyhlSAX5KXW1cTZrbZVHnLWfsQtV8" />
 </head>
 <body>
+
   <header id="header">
-    <a href="#inicio" class="logo">
+    <a href="#inicio" class="logo" aria-label="FJweb">
       <img src="Imagenes/FJlogo-header.png" alt="FJweb">
     </a>
+
     <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
       <span></span><span></span><span></span>
     </button>
+
     <nav>
       <ul id="nav-list">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#planes">Planes</a></li>
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#estudio">El Estudio</a></li>
+        <li><a href="#simulador">La Diferencia</a></li>
         <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#planes">Planes</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
   </header>
-  <section id="inicio">
-    <div class="hero-bg"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <h1 class="animate-in">Tu negocio.<br>En la web.</h1>
-      <p class="animate-in delay-1">Sitios modernos, rápidos y pensados para crecer.</p>
-      <a href="#planes" class="btn-primary animate-in delay-2">Ver planes</a>
-    </div>
-  </section>
-  <section id="servicios" class="section-alt">
-    <div class="section-inner">
-      <h2 class="section-title animate-in">Lo que hacemos.</h2>
-      <div class="services-grid">
 
-        <div class="service-item animate-in delay-1">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 38L20 28M34 8L42 16L22 36L8 40L12 26L34 8Z"
-                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <span>Diseño a medida</span>
-        </div>
+  <main>
 
-        <div class="service-item animate-in delay-2">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="6" y="8" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.8"/>
-              <path d="M14 36h12M20 28v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              <rect x="30" y="18" width="12" height="20" rx="2" stroke="currentColor" stroke-width="1.8"/>
-              <circle cx="36" cy="35" r="1.5" fill="currentColor"/>
-            </svg>
-          </div>
-          <span>Adaptado a celular</span>
-        </div>
+    <section id="inicio">
+      <canvas id="hero-canvas"></canvas>
 
-        <div class="service-item animate-in delay-3">
-          <div class="service-icon">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M26 8L14 26h10l-4 14 14-20H24l2-12z"
-                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <span>Rendimiento real</span>
-        </div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Tu negocio.<br>
+          En la web.
+        </h1>
 
-      </div>
-    </div>
-  </section>
-
-  <section id="planes" class="section">
-    <div class="section-inner">
-      <h2 class="section-title animate-in">Elegí tu plan.</h2>
-      <div class="planes-grid">
-
-        <div class="plan-card animate-in delay-1">
-          <div class="plan-image">
-            <img src="Imagenes/plan-basico.png" alt="Plan Básico"
-              onerror="this.parentNode.style.background='var(--bg3)';this.style.display='none'">
-          </div>
-          <h3>Plan Básico</h3>
-          <ul class="plan-highlights">
-            <li>Sitio de una sola página</li>
-            <li>Presentación del negocio</li>
-            <li>WhatsApp e Instagram integrados</li>
-            <li>Diseño adaptado a celular</li>
-          </ul>
-          <a href="plan-basico.html" class="btn-outline">Más información</a>
-        </div>
-
-        <div class="plan-card animate-in delay-2">
-          <div class="plan-image">
-            <img src="Imagenes/plan-profesional.png" alt="Plan Profesional"
-              onerror="this.parentNode.style.background='var(--bg3)';this.style.display='none'">
-          </div>
-          <h3>Plan Profesional</h3>
-          <ul class="plan-highlights">
-            <li>Hasta 4 secciones / páginas</li>
-            <li>Galería de fotos</li>
-            <li>Formulario de contacto</li>
-            <li>Diseño 50% personalizado</li>
-          </ul>
-          <a href="plan-profesional.html" class="btn-outline">Más información</a>
-        </div>
-
-        <div class="plan-card animate-in delay-3">
-          <div class="plan-image">
-            <img src="Imagenes/plan-avanzado.png" alt="Plan Avanzado"
-              onerror="this.parentNode.style.background='var(--bg3)';this.style.display='none'">
-          </div>
-          <h3>Plan Avanzado</h3>
-          <ul class="plan-highlights">
-            <li>Catálogo de hasta 30 productos</li>
-            <li>Ficha por producto: foto, descripción y precio</li>
-            <li>Carrito simple vía WhatsApp</li>
-            <li>Todo lo del plan anterior</li>
-          </ul>
-          <a href="plan-avanzado.html" class="btn-outline">Más información</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="portfolio" class="section-alt">
-    <div class="section-inner">
-      <h2 class="section-title animate-in">Portfolio.</h2>
-      <div class="portfolio-item animate-in delay-1">
-        <p class="portfolio-name">Carbones MD</p>
-        <p class="portfolio-desc">
-          Venta de carbón y leña en Sunchales.<br>
-          Catálogo con precios y pedidos directos por WhatsApp.
+        <p class="hero-subtitle">
+          Sitios modernos, rápidos y pensados para crecer. Desde Sunchales, Santa Fe.
         </p>
-        <a href="https://carbones-md.pages.dev/" target="_blank" rel="noopener" class="portfolio-link">
-          carbones-md.pages.dev ↗
-        </a>
+
+        <div class="hero-actions">
+          <a href="#planes" class="btn-primary">Ver planes</a>
+          <a href="#portfolio" class="btn-outline">Ver portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="estudio" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Lo que hacemos.</h2>
+          <p class="section-desc">Estructura, diseño y tecnología pensada para que tu negocio destaque y venda.</p>
+        </div>
+
+        <div class="floating-stage-wrapper reveal reveal-delay-1">
+          <div class="floating-stage-card" id="floating-stage">
+
+            <div class="stage-visual-pane">
+              <div class="logo-3d-viewport" id="logo-3d-viewport">
+                <canvas id="logo-3d-canvas"></canvas>
+              </div>
+              <img id="hidden-logo-source" src="Imagenes/FJlogo-header.png" style="display:none;" alt="">
+            </div>
+
+            <div class="stage-info-pane">
+              <h3>Diseño de autor.<br>Código a medida.</h3>
+              <p>
+                Desarrollamos cada proyecto desde cero para negocios que buscan diferenciarse. Sin constructores pesados, sin plantillas genéricas y con foco absoluto en que tus clientes te contacten directo por WhatsApp.
+              </p>
+
+              <div class="stage-feature-list">
+                <div class="stage-feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                  <span><strong>Mobile-First real:</strong> Diseñado minuciosamente para celulares y tablets.</span>
+                </div>
+
+                <div class="stage-feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                  <span><strong>Rendimiento puro:</strong> Carga limpia y código optimizado sin demoras.</span>
+                </div>
+
+                <div class="stage-feature-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12"/>
+                  </svg>
+                  <span><strong>Trato directo:</strong> Sin intermediarios, hablás directo con Juan y Francisco.</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulador" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">La diferencia.</h2>
+          <p class="section-desc">Deslizá la barra central para comparar un sitio convencional frente a la arquitectura de autor de FJweb.</p>
+        </div>
+
+        <div class="simulator-container reveal reveal-delay-1">
+
+          <div class="simulator-toolbar">
+            <span class="simulator-hint">Arrastrá la barra central para comparar en tiempo real</span>
+          </div>
+
+          <div class="simulator-frame" id="simulator-frame">
+            <div class="simulator-browser-bar">
+              <div class="browser-dots">
+                <span class="b-red"></span>
+                <span class="b-yellow"></span>
+                <span class="b-green"></span>
+              </div>
+              <span id="browser-url-text" class="browser-url-text">tunegocio.com — Comparativa en Vivo</span>
+            </div>
+
+            <div class="simulator-viewport" id="simulator-viewport" style="--split-pos: 60%;">
+
+              <div class="sim-layer conventional">
+                <div class="conv-site-header">
+                  <span class="conv-site-logo">EMPRESA EJEMPLO</span>
+                  <div class="conv-site-nav">
+                    <span>Inicio</span>
+                    <span>Servicios</span>
+                    <span>Contacto</span>
+                  </div>
+                </div>
+                <div class="conv-site-hero">
+                  <h4 class="conv-hero-title">Plantilla genérica<br>y carga lenta.</h4>
+                  <p class="conv-hero-desc">Constructores pesados, demoras al navegar y formularios largos que tus clientes nunca completan.</p>
+                  <div class="conv-hero-btn">Enviar consulta (demora 48hs)</div>
+                </div>
+              </div>
+
+              <div class="sim-layer fjweb">
+                <div class="fjweb-site-header">
+                  <img src="Imagenes/FJlogo-header.png" alt="FJweb" class="fjweb-site-logo">
+                  <div class="fjweb-site-nav">
+                    <span>Estudio</span>
+                    <span>Portfolio</span>
+                    <span>Contacto</span>
+                  </div>
+                </div>
+                <div class="fjweb-site-hero">
+                  <h4 class="fjweb-hero-title">Tu marca.<br>En alta definición.</h4>
+                  <p class="fjweb-hero-desc">Diseño de autor a medida, carga instantánea y pedidos directos a tu WhatsApp con un solo toque.</p>
+                  <a href="https://wa.me/543493495825" target="_blank" rel="noopener noreferrer" class="fjweb-hero-btn">
+                    <span>Pedir directo por WhatsApp</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="sim-handle" id="sim-handle">
+                <div class="sim-handle-grip">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/>
+                  </svg>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section-alt">
+      <div class="container">
+        <div class="portfolio-wrapper">
+          <div class="portfolio-header-nav reveal">
+            <h2 class="section-title" style="margin-bottom:0;">Portfolio.</h2>
+
+            <div class="portfolio-controls">
+              <span id="portfolio-counter" class="portfolio-counter">01 / 03</span>
+              <button class="portfolio-arrow" id="portfolio-prev" aria-label="Proyecto anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M15 18l-6-6 6-6"/>
+                </svg>
+              </button>
+              <button class="portfolio-arrow" id="portfolio-next" aria-label="Proyecto siguiente">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="portfolio-slider reveal reveal-delay-1">
+
+            <div class="portfolio-slide active" data-title="Terraf - Sereno" data-url="https://estudio-terraf-sereno.pages.dev/" data-display-url="estudio-terraf-sereno.pages.dev" data-img="Imagenes/preview-terraf-full.png">
+              <div class="project-card">
+                <div class="portfolio-visual-stage">
+                  <div class="safari-showcase" data-preview-trigger>
+                    <div class="safari-specular"></div>
+                    <div class="mockup-bar">
+                      <div class="mockup-dots">
+                        <span class="dot-red"></span>
+                        <span class="dot-yellow"></span>
+                        <span class="dot-green"></span>
+                      </div>
+                      <span class="mockup-url">estudio-terraf-sereno.pages.dev</span>
+                      <span class="mockup-expand-icon" title="Ampliar vista completa">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                        </svg>
+                      </span>
+                    </div>
+                    <div class="safari-viewport">
+                      <img src="Imagenes/preview-terraf-full.png" alt="Sitio web Estudio Terraf - Sereno">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-info">
+                  <span class="project-index">01</span>
+                  <h3 class="project-title">Terraf - Sereno</h3>
+                  <p class="project-location">San Francisco, Córdoba · Colonia Aldao, Santa Fe</p>
+                  <p class="project-desc">
+                    Estudio jurídico de estética editorial burdó y dorado. Presenta áreas de práctica con claridad y deriva consultas por localidad directo al WhatsApp de cada profesional.
+                  </p>
+                  <div class="project-actions">
+                    <a href="https://estudio-terraf-sereno.pages.dev/" target="_blank" rel="noopener" class="project-btn-primary">
+                      <span>Visitar sitio</span>
+                      <span>↗</span>
+                    </a>
+                    <button type="button" class="project-btn-secondary" data-preview-trigger>
+                      Vista completa
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="portfolio-slide" data-title="Veterinaria Ballari" data-url="https://juanrollonfranciscobeltramo.github.io/veterinaria-ballari/" data-display-url="juanrollonfranciscobeltramo.github.io/veterinaria-ballari" data-img="Imagenes/preview-ballari-full.png">
+              <div class="project-card">
+                <div class="portfolio-visual-stage">
+                  <div class="safari-showcase" data-preview-trigger>
+                    <div class="safari-specular"></div>
+                    <div class="mockup-bar">
+                      <div class="mockup-dots">
+                        <span class="dot-red"></span>
+                        <span class="dot-yellow"></span>
+                        <span class="dot-green"></span>
+                      </div>
+                      <span class="mockup-url">veterinaria-ballari.github.io</span>
+                      <span class="mockup-expand-icon" title="Ampliar vista completa">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                        </svg>
+                      </span>
+                    </div>
+                    <div class="safari-viewport">
+                      <img src="Imagenes/preview-ballari-full.png" alt="Sitio web Veterinaria Ballari">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-info">
+                  <span class="project-index">02</span>
+                  <h3 class="project-title">Veterinaria Ballari</h3>
+                  <p class="project-location">Colonia Bossi, Santa Fe</p>
+                  <p class="project-desc">
+                    Atención clínica de grandes animales y catálogo digital de insumos rurales con solicitud de turnos y pedidos directos por WhatsApp.
+                  </p>
+                  <div class="project-actions">
+                    <a href="https://juanrollonfranciscobeltramo.github.io/veterinaria-ballari/" target="_blank" rel="noopener" class="project-btn-primary">
+                      <span>Visitar sitio</span>
+                      <span>↗</span>
+                    </a>
+                    <button type="button" class="project-btn-secondary" data-preview-trigger>
+                      Vista completa
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="portfolio-slide" data-title="Carbones MD" data-url="https://carbones-md.pages.dev/" data-display-url="carbones-md.pages.dev" data-img="Imagenes/preview-carbones-full.png">
+              <div class="project-card">
+                <div class="portfolio-visual-stage">
+                  <div class="safari-showcase" data-preview-trigger>
+                    <div class="safari-specular"></div>
+                    <div class="mockup-bar">
+                      <div class="mockup-dots">
+                        <span class="dot-red"></span>
+                        <span class="dot-yellow"></span>
+                        <span class="dot-green"></span>
+                      </div>
+                      <span class="mockup-url">carbones-md.pages.dev</span>
+                      <span class="mockup-expand-icon" title="Ampliar vista completa">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                          <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                        </svg>
+                      </span>
+                    </div>
+                    <div class="safari-viewport">
+                      <img src="Imagenes/preview-carbones-full.png" alt="Sitio web Carbones MD">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-info">
+                  <span class="project-index">03</span>
+                  <h3 class="project-title">Carbones MD</h3>
+                  <p class="project-location">Sunchales, Santa Fe</p>
+                  <p class="project-desc">
+                    Catálogo interactivo con carrito de compras para venta mayorista y minorista de carbón y leña, con envío de pedidos por WhatsApp.
+                  </p>
+                  <div class="project-actions">
+                    <a href="https://carbones-md.pages.dev/" target="_blank" rel="noopener" class="project-btn-primary">
+                      <span>Visitar sitio</span>
+                      <span>↗</span>
+                    </a>
+                    <button type="button" class="project-btn-secondary" data-preview-trigger>
+                      Vista completa
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="portfolio-dock reveal reveal-delay-2" role="tablist" aria-label="Seleccionar proyecto">
+            <button type="button" class="dock-item active" data-slide-target="0" role="tab" aria-selected="true">
+              <div class="dock-thumb">
+                <img src="Imagenes/preview-terraf-full.png" alt="">
+              </div>
+              <div class="dock-meta">
+                <span class="dock-num">01</span>
+                <span class="dock-name">Terraf - Sereno</span>
+                <span class="dock-sub">Estudio Jurídico</span>
+              </div>
+            </button>
+
+            <button type="button" class="dock-item" data-slide-target="1" role="tab" aria-selected="false">
+              <div class="dock-thumb">
+                <img src="Imagenes/preview-ballari-full.png" alt="">
+              </div>
+              <div class="dock-meta">
+                <span class="dock-num">02</span>
+                <span class="dock-name">Veterinaria Ballari</span>
+                <span class="dock-sub">Salud Animal &amp; Campo</span>
+              </div>
+            </button>
+
+            <button type="button" class="dock-item" data-slide-target="2" role="tab" aria-selected="false">
+              <div class="dock-thumb">
+                <img src="Imagenes/preview-carbones-full.png" alt="">
+              </div>
+              <div class="dock-meta">
+                <span class="dock-num">03</span>
+                <span class="dock-name">Carbones MD</span>
+                <span class="dock-sub">Catálogo &amp; Pedidos</span>
+              </div>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="portfolio-modal" id="portfolio-modal" aria-hidden="true">
+      <div class="portfolio-modal-backdrop" id="portfolio-modal-backdrop"></div>
+      <div class="portfolio-modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-url-label">
+        <div class="portfolio-modal-bar">
+          <div class="mockup-dots">
+            <span class="dot-red"></span>
+            <span class="dot-yellow"></span>
+            <span class="dot-green"></span>
+          </div>
+          <span class="portfolio-modal-url" id="modal-url-label"></span>
+          <div class="portfolio-modal-actions">
+            <a href="#" target="_blank" rel="noopener" class="modal-visit-link" id="modal-visit-link">Abrir sitio ↗</a>
+            <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Cerrar vista previa">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="portfolio-modal-scroll" id="portfolio-modal-scroll">
+          <img id="portfolio-modal-img" src="" alt="Vista previa completa">
+        </div>
       </div>
     </div>
-  </section>
-  
-  <section id="contacto" class="section">
-    <div class="section-inner">
-      <h2 class="section-title animate-in">Contacto.</h2>
-      <div class="contact-info animate-in delay-1">
-        <p class="contact-item">Sunchales, Santa Fe</p>
-        <p class="contact-item">
-          <a href="https://wa.me/543493495825" target="_blank" rel="noopener">3493 495825</a>
-          &nbsp;/&nbsp;
-          <a href="https://wa.me/543493440025" target="_blank" rel="noopener">3493 440025</a>
-        </p>
-        <p class="contact-item">
-          <a href="https://instagram.com/FJweb_" target="_blank" rel="noopener">@FJweb_</a>
-        </p>
+
+    <section id="planes" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Elegí tu plan.</h2>
+          <p class="section-desc">Propuestas claras para cada etapa de tu negocio.</p>
+        </div>
+
+        <div class="planes-grid">
+
+          <div class="plan-card reveal">
+            <div class="plan-image">
+              <img src="Imagenes/plan-basico.png" alt="Plan Básico" onerror="this.parentNode.style.background='var(--bg3)';this.style.display='none'">
+            </div>
+            <h3>Plan Básico</h3>
+            <ul class="plan-highlights">
+              <li>Sitio de una sola página</li>
+              <li>Presentación del negocio</li>
+              <li>WhatsApp e Instagram integrados</li>
+              <li>Diseño adaptado a celular</li>
+            </ul>
+            <div class="plan-footer-actions">
+              <a href="plan-basico.html" class="btn-outline" style="text-align:center;">Más información</a>
+            </div>
+          </div>
+
+          <div class="plan-card reveal reveal-delay-1">
+            <div class="plan-image">
+              <img src="Imagenes/plan-profesional.png" alt="Plan Profesional" onerror="this.parentNode.style.background='var(--bg3)';this.style.display='none'">
+            </div>
+            <h3>Plan Profesional</h3>
+            <ul class="plan-highlights">
+              <li>Hasta 4 secciones / páginas</li>
+              <li>Galería de fotos</li>
+              <li>Formulario de contacto</li>
+              <li>Diseño 50% personalizado</li>
+            </ul>
+            <div class="plan-footer-actions">
+              <a href="plan-profesional.html" class="btn-outline" style="text-align:center;">Más información</a>
+            </div>
+          </div>
+
+          <div class="plan-card reveal reveal-delay-2">
+            <div class="plan-image">
+              <img src="Imagenes/plan-avanzado.png" alt="Plan Avanzado" onerror="this.parentNode.style.background='var(--bg3)';this.style.display='none'">
+            </div>
+            <h3>Plan Avanzado</h3>
+            <ul class="plan-highlights">
+              <li>Catálogo de hasta 30 productos</li>
+              <li>Ficha por producto: foto, descripción y precio</li>
+              <li>Carrito simple vía WhatsApp</li>
+              <li>Todo lo del plan anterior</li>
+            </ul>
+            <div class="plan-footer-actions">
+              <a href="plan-avanzado.html" class="btn-outline" style="text-align:center;">Más información</a>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section id="contacto" class="section-alt">
+      <div class="container">
+        <div class="contact-block reveal">
+          <h2 class="section-title">Contacto.</h2>
+          <div class="contact-items">
+            <p class="contact-line">Sunchales, Santa Fe</p>
+            <p class="contact-line">
+              <a href="https://wa.me/543493495825" target="_blank" rel="noopener">3493 495825</a>
+              &nbsp;/&nbsp;
+              <a href="https://wa.me/543493440025" target="_blank" rel="noopener">3493 440025</a>
+            </p>
+            <p class="contact-line">
+              <a href="https://instagram.com/FJweb_" target="_blank" rel="noopener">@FJweb_</a>
+            </p>
+          </div>
+
+          <a href="#" class="btn-primary" onclick="window.open(getWALink(''), '_blank'); return false;">
+            Escribinos por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
     <p>©FJweb 2026</p>
   </footer>
 
   <a href="#" id="wa-float" class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 0 24 24">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
     </svg>
   </a>
 
+  <script src="three.min.js"></script>
   <script src="main.js"></script>
 </body>
 </html>
